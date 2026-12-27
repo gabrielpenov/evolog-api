@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FF5A1F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Evolog">
+<title>Evolog</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+<div class="phone">
+  <main id="tela" class="tela"></main>
+  <nav id="abas" class="abas" aria-label="Navegação" hidden>
+    <button data-acao="aba" data-aba="hoje">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8"/></svg>Hoje
+    </button>
+    <button data-acao="aba" data-aba="skills">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4z"/></svg>Skills
+    </button>
+    <button data-acao="aba" data-aba="calendario">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Calendário
+    </button>
+    <button data-acao="aba" data-aba="perfil">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.2-3.8 4-5.8 7.5-5.8s6.3 2 7.5 5.8"/></svg>Perfil
+    </button>
+  </nav>
+  <div id="folha"></div>
+  <div id="wipe" class="wipe" hidden></div>
+  <div id="abertura" class="abertura" aria-hidden="true">
+    <svg viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice">
+      <g class="ab-expande"><g class="ab-gira">
+        <polygon class="ab-miolo" points="195,362 247,392 247,452 195,482 143,452 143,392"/>
+        <polygon points="195,362 247,392 247,452 195,482 143,452 143,392" fill="none" stroke="#000" stroke-width="15" stroke-linejoin="round"/>
+      </g></g>
+    </svg>
+  </div>
+</div>
+<script type="module" src="app.js?v=10"></script>
+</body>
+</html>

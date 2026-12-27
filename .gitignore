@@ -1,0 +1,20 @@
+# Banco local com os seus dados (é criado sozinho na primeira vez)
+*.db
+*.db-journal
+
+# Ambiente virtual do Python
+.venv/
+venv/
+
+# Cache do Python e dos testes
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
